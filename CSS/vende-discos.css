@@ -1,0 +1,118 @@
+.titulo-linea{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-top: 20px;
+}
+.titulo-linea::before,
+.titulo-linea::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px solid #222;
+}
+.titulo-linea::before {
+  margin-right: 20px; 
+}
+
+.titulo-linea::after {
+  margin-left: 20px;
+}
+
+#principal{
+    display: flex;
+    margin: 50px 0;
+}
+
+#contenedor-formulario{
+    padding: 0 50px;
+}
+.parte-formulario{
+    display: flex;
+    gap: 45px;
+}
+
+h2{
+    margin-bottom: 15px;
+}
+label{
+    font-family: "Oswald", sans-serif;
+    display: block;
+}
+
+input[type="text"], input[type="tel"], input[type="email"], select, textarea, #fotos-disco{
+    width: 350px;
+    height: 30px;
+    padding: 10px;
+    border: 0.5px solid #3d5a80;
+    outline: 0.5px solid #3d5a80;
+    background-color: #f4f1ea;
+    box-shadow: 4px 4px 4px #1a1a1a21;
+    margin: 10px 0;
+    transition: .3s;
+}
+input[type="text"]:focus, input[type="tel"]:focus, input[type="email"]:focus, select:focus, textarea:focus, #fotos-disco:hover{
+    border: 1px solid #d95a2b;
+    outline: 1px solid #d95a2b;
+    scale: 1.05;
+}
+
+select{
+    padding: 0 10px;  
+    height: 40px;
+}
+
+textarea{
+    height: 200px;
+    resize: none;
+}
+
+input[type="file"]{
+    display: none;
+}
+#fotos-disco{
+    height: 46px;
+    cursor: pointer;
+}
+
+#terminos-contenedor{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+input[type="checkbox"]{
+    width: 25px;
+    height: 25px;
+    border: 0.5px solid #3d5a80;
+    outline: 0.5px solid #3d5a80;
+    background-color: #f4f1ea;
+    box-shadow: 4px 4px 4px #1a1a1a21;
+    margin: 10px 0;
+    transition: .3s;
+}
+input[type="checkbox"]:checked{
+    border: 0.5px solid #d95a2b;
+    outline: 0.5px solid #d95a2b;
+}
+
+#contenedor-submit{
+    display: flex;
+    justify-content: center;
+}
+input[type="submit"]{
+    margin-top: 40px;
+    width: 240px;
+    height: 45px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    background-color: #d95a2b;
+    color: #f4f1ea;
+    font-family: "Oswald", sans-serif;
+    font-size: 24px;
+    transition: .3s;
+}
+input[type="submit"]:hover{
+    scale: 1.1;
+    background-color: #3d5a80;
+}

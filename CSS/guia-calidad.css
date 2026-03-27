@@ -1,0 +1,81 @@
+.titulo-linea{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-top: 20px;
+}
+.titulo-linea::before,
+.titulo-linea::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px solid #222;
+}
+.titulo-linea::before {
+  margin-right: 20px; 
+}
+
+.titulo-linea::after {
+  margin-left: 20px;
+}
+#info-guia{
+    padding: 0 90px;
+}
+
+section{
+    margin: 50px 0;
+}
+
+#contenedor-tabla{
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+table{
+    width: 1000px;
+    box-shadow: 0 0 10px #1a1a1a21;
+    border-collapse: collapse;
+}
+th{
+    padding: 10px 40px;
+    background-color: #d95a2b;
+}
+th h2{
+    color: #f4f1ea;
+}
+td:first-child{
+    text-align: center;
+    font-weight: bolder;
+}
+td:nth-child(2){
+    text-align: center;
+}
+td{
+    background-color: #f4f1ea;
+    padding: 30px 20px;
+}
+tr:not(thead tr){
+    transition: .3s;
+}
+tr:hover:not(thead tr){
+    box-shadow: 0 0 10px #1a1a1a21;
+    scale: 1.1;
+}
+
+#guia h2{
+    text-align: center;
+}
+#guia ol{
+    list-style-position: inside;
+    text-align: center;
+    color: #d95a2b;
+}
+#guia ol li{
+    font-family: "Oswald", sans-serif;
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+#guia ol li::marker{
+    color: #d95a2b;
+    font-weight: bold
+}

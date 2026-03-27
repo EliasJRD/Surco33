@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surco 33</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./CSS/general.css">
+    <link rel="stylesheet" href="./CSS/repertorio.css">
+</head>
+
+<body>
+    <header>
+        <div id="header-interno">
+            <div>
+                <a href="#">
+                    <img src="./IMG/LogoS.png" alt="Surco 33">
+                </a>
+                <a id="logo-header" href="#">Surco 33</a>
+            </div>
+
+            <nav>
+                <a href="./index.html">Inicio</a>
+                <a href="./repertorio.html" id="actual">Repertorio</a>
+                <a href="./guia-calidad.html">Guia de calidad</a>
+                <a href="./vende-discos.html">Vende tus discos</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="titulo-linea">
+            <h1>Repertorio</h1>
+        </div>
+        <section id="principal">
+            <div id="filtros">
+                <h2>Filtros</h2>
+                <details open>
+                    <summary>
+                        <h3>Genero</h3>
+                    </summary>
+                    <div class="categoria-filtro">
+                        <div class="renglon">
+                            <input type="checkbox" name="genero" value="Pop">
+                            <p>Pop</p> <br>
+                        </div>
+                        <div class="renglon">
+                            <input type="checkbox" name="genero" value="Hip-Hop / Rap">
+                            <p>Hip-Hop / Rap</p> <br>
+                        </div>
+                        <div class="renglon">
+                            <input type="checkbox" name="genero" value="Rock">
+                            <p>Rock</p> <br>
+                        </div>
+                        <div class="renglon">
+                            <input type="checkbox" name="genero" value="Jazz">
+                            <p>Jazz</p> <br>
+                        </div>
+                        <div class="renglon">
+                            <input type="checkbox" name="genero" value="Electrónica">
+                            <p>Electrónica</p> <br>
+                        </div>
+                        <div class="renglon">
+                            <input type="checkbox" name="genero" value="Heavy Metal">
+                            <p>Heavy Metal</p> <br>
+                        </div>
+                    </div>
+                </details>
+                <details open>
+                    <summary>
+                        <h3>Calidad</h3>
+                    </summary>
+                    <div class="categoria-filtro">
+                        <div class="renglon">
+                            <input type="checkbox" name="calidad" value="M">
+                            <p>Mint (M)</p> <br>
+                        </div>
+                        <div class="renglon">
+                            <input type="checkbox" name="calidad" value="NM">
+                            <p>Near Mint (NM)</p> <br>
+                        </div>
+                        <div class="renglon">
+                            <input type="checkbox" name="calidad" value="VG+">
+                            <p>Very Good Plus (VG+)</p> <br>
+                        </div>
+                        <div class="renglon">
+                            <input type="checkbox" name="calidad" value="VG">
+                            <p>Very Good (VG)</p> <br>
+                        </div>
+                        <div class="renglon">
+                            <input type="checkbox" name="calidad" value="G">
+                            <p>Good (G)</p> <br>
+                        </div>
+                        <div class="renglon">
+                            <input type="checkbox" name="calidad" value="P">
+                            <p>Poor (P)</p> <br>
+                        </div>
+                    </div>
+                </details>
+                <details open>
+                    <summary>
+                        <h3>Precio</h3>
+                    </summary>
+                    <div class="categoria-filtro">
+                        <label for="precio-minimo">$</label>
+                        <input type="text" id="precio-minimo" inputmode="numeric" pattern="[0-9]*" placeholder="0">
+                        <label for="">-</label>
+                        <label for="precio-maximo">$</label>
+                        <input type="text" id="precio-maximo" inputmode="numeric" pattern="[0-9]*" placeholder="9000">
+                    </div>
+                </details>
+            </div>
+            <div id="albums">
+                <div class="vinyl" data-genero="Rock" data-calidad="VG+">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/TheDarkSide.png" alt="The Dark Side of the Moon">
+                        <div class="vinyl-precio">
+                            <p>$630</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>VG+</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>The Dark Side of the Moon</h3>
+                        <p>Pink Floyd</p>
+                        <p class="fecha">1973</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl" data-genero="Rock" data-calidad="NM">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/AbbeyRoad.png" alt="Abbey Road">
+                        <div class="vinyl-precio">
+                            <p>$810</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>NM</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Abbey Road</h3>
+                        <p>The Beatles</p>
+                        <p class="fecha">1969</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl" data-genero="Pop" data-calidad="VG">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/Thriller.png" alt="Thriller">
+                        <div class="vinyl-precio">
+                            <p>$324</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>VG</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Thriller</h3>
+                        <p>Michael Jackson</p>
+                        <p class="fecha">1982</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl" data-genero="Rock" data-calidad="G">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/Rumours.png" alt="Rumours">
+                        <div class="vinyl-precio">
+                            <p>$216</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>G</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Rumours</h3>
+                        <p>Fleetwood Mac</p>
+                        <p class="fecha">1977</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl" data-genero="Jazz" data-calidad="M">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/KindBlue.png" alt="Kind of Blue">
+                        <div class="vinyl-precio">
+                            <p>$720</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>M</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Kind of Blue</h3>
+                        <p>Miles Davis</p>
+                        <p class="fecha">1959</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl" data-genero="Rock" data-calidad="VG+">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/Nevermind.png" alt="Nevermind">
+                        <div class="vinyl-precio">
+                            <p>$540</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>VG+</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Nevermind</h3>
+                        <p>Nirvana</p>
+                        <p class="fecha">1991</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl" data-genero="Hip-Hop / Rap" data-calidad="NM">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/ToPimp.png" alt="To Pimp a Butterfly">
+                        <div class="vinyl-precio">
+                            <p>$504</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>NM</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>To Pimp a Butterfly</h3>
+                        <p>Kendrick Lamar</p>
+                        <p class="fecha">2015</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl" data-genero="Electrónica" data-calidad="M">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/RandomAccess.png" alt="Random Access Memories">
+                        <div class="vinyl-precio">
+                            <p>$630</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>M</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Random Access Memories</h3>
+                        <p>Daft Punk</p>
+                        <p class="fecha">2013</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl" data-genero="Rock" data-calidad="M">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/Am.png" alt="AM">
+                        <div class="vinyl-precio">
+                            <p>$468</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>M</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>AM</h3>
+                        <p>Arctic Monkeys</p>
+                        <p class="fecha">2013</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl" data-genero="Pop" data-calidad="NM">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/Blond.png" alt="Blonde">
+                        <div class="vinyl-precio">
+                            <p>$2,700</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>NM</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Blonde</h3>
+                        <p>Frank Ocean</p>
+                        <p class="fecha">2016</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl" data-genero="Rock" data-calidad="G">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/ANight.png" alt="A Night at the Opera">
+                        <div class="vinyl-precio">
+                            <p>$180</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>G</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>A Night at the Opera</h3>
+                        <p>Queen</p>
+                        <p class="fecha">1975</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl" data-genero="Rock" data-calidad="G">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/TheVelvet.png" alt="The Velvet Underground & Nico">
+                        <div class="vinyl-precio">
+                            <p>$270</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>G</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>The Velvet Underground & Nico</h3>
+                        <p>The Velvet Underground</p>
+                        <p class="fecha">1967</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl oculto" data-genero="Electrónica" data-calidad="M">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/oculto/TheMountain.png" alt="The Mountain">
+                        <div class="vinyl-precio">
+                            <p>$680</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>M</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>The Mountain</h3>
+                        <p>Gorillaz</p>
+                        <p class="fecha">2026</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl oculto" data-genero="Rock" data-calidad="M">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/oculto/NothingAbout.png" alt="Nothing's About to Happen to Me">
+                        <div class="vinyl-precio">
+                            <p>$750</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>M</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Nothing's About to Happen to Me</h3>
+                        <p>Mitski</p>
+                        <p class="fecha">2026</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl oculto" data-genero="Rock" data-calidad="M">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/oculto/Luz.png" alt="Daños Luz">
+                        <div class="vinyl-precio">
+                            <p>$620</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>M</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Daños Luz</h3>
+                        <p>Enjambre</p>
+                        <p class="fecha">2026</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl oculto" data-genero="Pop" data-calidad="M">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/oculto/TheRomantic.png" alt="The Romantic">
+                        <div class="vinyl-precio">
+                            <p>$590</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>M</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>The Romantic</h3>
+                        <p>Bruno Mars</p>
+                        <p class="fecha">2026</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl oculto" data-genero="Rock" data-calidad="VG">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/oculto/Artaud.png" alt="Artaud">
+                        <div class="vinyl-precio">
+                            <p>$1100</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>VG</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Artaud</h3>
+                        <p>Pescado Rabioso</p>
+                        <p class="fecha">1973</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl oculto" data-genero="Pop" data-calidad="VG+">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/oculto/Romance.png" alt="Romance">
+                        <div class="vinyl-precio">
+                            <p>$450</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>VG+</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Romance</h3>
+                        <p>Luis Miguel</p>
+                        <p class="fecha">1991</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl oculto" data-genero="Pop" data-calidad="M">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/oculto/UnVerano.png" alt="Un Verano Sin Ti">
+                        <div class="vinyl-precio">
+                            <p>$950</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>M</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Un Verano Sin Ti</h3>
+                        <p>Bad Bunny</p>
+                        <p class="fecha">2022</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl oculto" data-genero="Pop" data-calidad="VG+">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/oculto/Mas.png" alt="Más">
+                        <div class="vinyl-precio">
+                            <p>$380</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>VG+</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Más</h3>
+                        <p>Alejandro Sanz</p>
+                        <p class="fecha">1997</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl oculto" data-genero="Rock" data-calidad="VG">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/oculto/Re.png" alt="Re">
+                        <div class="vinyl-precio">
+                            <p>$500</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>VG</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Re</h3>
+                        <p>Café Tacvba</p>
+                        <p class="fecha">1994</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl oculto" data-genero="Rock" data-calidad="VG+">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/oculto/OkComputer.png" alt="OK Computer">
+                        <div class="vinyl-precio">
+                            <p>$1350</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>VG+</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>OK Computer</h3>
+                        <p>Radiohead</p>
+                        <p class="fecha">1997</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl oculto" data-genero="Rock" data-calidad="VG">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/oculto/ClicsModernos.png" alt="Clics modernos">
+                        <div class="vinyl-precio">
+                            <p>$700</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>VG</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Clics modernos</h3>
+                        <p>Charly García</p>
+                        <p class="fecha">1983</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vinyl oculto" data-genero="Rock" data-calidad="VG+">
+                    <div class="vinyl-image">
+                        <img src="./IMG/repertorio/oculto/RoomOn.png" alt="Room on Fire">
+                        <div class="vinyl-precio">
+                            <p>$600</p>
+                        </div>
+                        <div class="vinyl-calidad">
+                            <p>VG+</p>
+                        </div>
+                    </div>
+                    <div class="vinyl-text">
+                        <h3>Room on Fire</h3>
+                        <p>The Strokes</p>
+                        <p class="fecha">2003</p>
+                        <a href="#" class="btn-comprar">
+                            <p>Comprar</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div id="contenedor-mas">
+                    <button id="btn-mas">
+                        <h3>Ver más</h3>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div id="footer-interno">
+            <div id="footer-logo">
+                <a href="#">
+                    <img src="./IMG/LogoM.png" alt="Surco 33">
+                </a>
+            </div>
+
+            <div id="footer-centro">
+                <div id="footer-indice">
+                    <div>
+                        <a href="./index.html">Inicio</a>
+                        <a href="./repertorio.html">Repertorio</a>
+                    </div>
+                    <div>
+                        <a href="./guia-calidad.html">Guia de calidad</a>
+                        <a href="./vende-discos.html">Vende tus discos</a>
+                    </div>
+                </div>
+                <div id="footer-info">
+                    <p>Av. de los Vinilos 1970, Ciudad Juárez.</p>
+                    <p>Lunes a Sábado de 12:00 PM a 8:00 PM.</p>
+                    <p>© 2026 Surco 33. Proyecto de Práctica.</p>
+                </div>
+            </div>
+
+            <div id="footer-redes">
+                <h2>Redes Sociales</h2>
+                <div>
+                    <a href="https://www.instagram.com/elitozy/" target="_blank"><img src="./IMG/Instagram.png"
+                            alt="Instagram Surco 33"></a>
+                    <a href="https://www.facebook.com/" target="_blank"><img src="./IMG/Facebook.png"
+                            alt="Facebook Surco 33"></a>
+                    <a href="https://www.tiktok.com/" target="_blank"><img src="./IMG/Tiktok.png"
+                            alt="Tiktok Surco 33"></a>
+                    <a href="https://www.youtube.com/" target="_blank"><img src="./IMG/Youtube.png"
+                            alt="Youtube Surco 33"></a>
+                </div>
+                <h2>Surco 33</h2>
+            </div>
+        </div>
+    </footer>
+    <script src="./JS/repertorio.js"></script>
+</body>
+
+</html>

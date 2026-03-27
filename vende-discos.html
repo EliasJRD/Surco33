@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surco 33</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./CSS/general.css">
+    <link rel="stylesheet" href="./CSS/vende-discos.css">
+</head>
+
+<body>
+    <header>
+        <div id="header-interno">
+            <div>
+                <a href="#">
+                    <img src="./IMG/LogoS.png" alt="Surco 33">
+                </a>
+                <a id="logo-header" href="#">Surco 33</a>
+            </div>
+
+            <nav>
+                <a href="./index.html">Inicio</a>
+                <a href="./repertorio.html">Repertorio</a>
+                <a href="./guia-calidad.html">Guia de calidad</a>
+                <a href="./vende-discos.html" id="actual">Vende tus discos</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="titulo-linea">
+            <h1>Vende tus discos</h1>
+        </div>
+        <section id="principal">
+            <img src="./IMG/FormularioSide.png" alt="Surco 33 Formulario">
+            <div id="contenedor-formulario">
+                <form action="#">
+                    <h2>Datos de contacto</h2>
+                    <div class="parte-formulario">
+                        <div class="columna1">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" required>
+                            <label for="telefono">Telefono</label>
+                            <input type="tel" id="telefono" required>
+                        </div>
+                        <div class="columna2">
+                            <label for="correo">Correo</label>
+                            <input type="email" id="correo" required>
+                        </div>
+                    </div>
+                    <h2>Detalles del disco</h2>
+                    <div class="parte-formulario">
+                        <div class="columna1">
+                            <label for="artista">Artista / Banda</label>
+                            <input type="text" id="artista" required>
+                            <label for="condicion">Condicion del disco</label>
+                            <select name="condicion" id="condicion" required>
+                                <option value="" disabled selected hidden>Seleccionar</option>
+                                <option value="M">M</option>
+                                <option value="NM">NM</option>
+                                <option value="VG+">VG+</option>
+                                <option value="VG">VG</option>
+                                <option value="G">G</option>
+                                <option value="P">P</option>
+                            </select>
+                        </div>
+                        <div class="columna2">
+                            <label for="titulo">Titulo del album</label>
+                            <input type="text" id="titulo" required>
+                        </div>
+                    </div>
+                    <h2>Evidencia y detalles extra</h2>
+                    <div class="parte-formulario">
+                        <div class="columna1">
+                            <label for="comentarios">Comentarios adicionales</label>
+                            <textarea id="comentarios" required></textarea>
+                            <div id="terminos-contenedor">
+                                <label for="terminos">Acepto los terminos y condiciones</label>
+                                <input type="checkbox" id="terminos" required>
+                            </div>
+                        </div>
+                        <div class="columna2">
+                            <label for="fotos">Fotos del disco</label>
+                            <input type="file" id="fotos">
+                            <label for="fotos" id="fotos-disco" required>Seleccionar Archivos</label>
+                        </div>
+                    </div>
+                    <div id="contenedor-submit">
+                        <input type="submit">
+                    </div>
+                </form>
+            </div>
+        </section>
+    
+    </main>
+    <footer>
+        <div id="footer-interno">
+            <div id="footer-logo">
+                <a href="#">
+                    <img src="./IMG/LogoM.png" alt="Surco 33">
+                </a>
+            </div>
+
+            <div id="footer-centro">
+                <div id="footer-indice">
+                    <div>
+                        <a href="./index.html">Inicio</a>
+                        <a href="./repertorio.html">Repertorio</a>
+                    </div>
+                    <div>
+                        <a href="./guia-calidad.html">Guia de calidad</a>
+                        <a href="./vende-discos.html">Vende tus discos</a>
+                    </div>
+                </div>
+                <div id="footer-info">
+                    <p>Av. de los Vinilos 1970, Ciudad Juárez.</p>
+                    <p>Lunes a Sábado de 12:00 PM a 8:00 PM.</p>
+                    <p>© 2026 Surco 33. Proyecto de Práctica.</p>
+                </div>
+            </div>
+
+            <div id="footer-redes">
+                <h2>Redes Sociales</h2>
+                <div>
+                    <a href="https://www.instagram.com/elitozy/" target="_blank"><img src="./IMG/Instagram.png"
+                            alt="Instagram Surco 33"></a>
+                    <a href="https://www.facebook.com/" target="_blank"><img src="./IMG/Facebook.png"
+                            alt="Facebook Surco 33"></a>
+                    <a href="https://www.tiktok.com/" target="_blank"><img src="./IMG/Tiktok.png"
+                            alt="Tiktok Surco 33"></a>
+                    <a href="https://www.youtube.com/" target="_blank"><img src="./IMG/Youtube.png"
+                            alt="Youtube Surco 33"></a>
+                </div>
+                <h2>Surco 33</h2>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

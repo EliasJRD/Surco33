@@ -1,0 +1,225 @@
+#hero{
+    height: 350px;
+    width: auto;
+
+    background-color: #1a1a1a;
+    background-image: url('../IMG/index/ImagenFondo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+    margin: 50px 0;
+}
+#hero-interno{
+    width: 1366px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 80px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+h1{
+    color: #f4f1ea;
+}
+#hero p{
+    font-family: "Oswald", sans-serif;
+    font-size: 24px;
+    color: #f4f1ea;
+    width: 800px;
+}
+#hero a{
+    display: flex;
+    width: 250px;
+    height: 60px;
+    background-color: #d95a2b;
+    border-radius: 10px;
+    
+    align-items: center;
+    justify-content: center;
+    transition: .3s;
+}
+#hero a:hover{
+    background-color: #3d5a80;
+    scale: 1.1;
+}
+
+#hero h2{
+    color: #f4f1ea;
+}
+
+h2:not(#hero h2){
+    text-align: center;
+}
+#guia ol{
+    list-style-position: inside;
+    text-align: center;
+    color: #d95a2b;
+}
+#guia ol li{
+    font-family: "Oswald", sans-serif;
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+#guia ol li::marker{
+    color: #d95a2b;
+    font-weight: bold
+}
+
+.vinilos-destacados{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.titulo-linea{
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.titulo-linea::before,
+.titulo-linea::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px solid #222;
+}
+.titulo-linea::before {
+  margin-right: 20px; 
+}
+
+.titulo-linea::after {
+  margin-left: 20px;
+}
+
+.vinilos{
+    width: 100%;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+.vinyl{
+    width: 300px;
+    height: 480px;
+    box-shadow: 0 0 10px #1a1a1a21;
+    transition: .3s;
+}
+.vinyl:hover{
+    transform: scale(1.05);
+}
+.vinyl-image{
+    height: 300px;
+    width: 300px;
+    position: relative;
+    overflow: hidden;
+}
+.vinyl-etiqueta{
+    width: 100px;
+    height: 30px;
+
+    background-color: #d95a2b;
+    border-radius: 10px;
+    
+    position: absolute;
+    bottom: 10px;
+    left: 210px;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+.vinyl-etiqueta p{
+    color: #f4f1ea;
+}
+.vinilos .vinyl:first-child .vinyl-etiqueta{
+    display: flex;
+}
+
+.vinyl-text{
+    padding: 15px 30px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+}
+.vinyl-text h3:not(.btn-detalles h3){
+    padding-bottom: 6px;
+}
+.fecha{
+    font-size: 14px;
+}
+.btn-detalles{
+    display: flex;
+    width: 200px;
+    height: 40px;
+    margin-top: auto;
+    align-items: center;
+    justify-content: center;
+    background-color: #d95a2b;
+    border-radius: 10px;
+    transition: .3s;
+    position: relative;
+    left: 20px;
+}
+.btn-detalles h3{
+    color:#f4f1ea;
+}
+.btn-detalles:hover{
+    background-color: #3d5a80;
+    scale: 1.1;
+}
+
+#suscripcion{
+    height: 260px;
+    width: auto;
+
+    background-color: #1a1a1a;
+    background-image: url('../IMG/index/ImagenFondoCorreo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+#suscripcion-interior{
+    width: 1366px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+#suscripcion-interior h2, label{
+    color:#f4f1ea;
+    display: block;
+    text-align: center;
+    margin-bottom: 10px;
+}
+#correo{
+    display: block;
+    margin: 0 auto;
+    width: 345px;
+    height: 40px;
+    background-color: #1a1a1a;
+    border: 2px solid #f4f1ea;
+    outline: none;
+    text-align: center;
+    color: #f4f1ea;
+    padding: 8px;
+    transition: .3s;
+}
+#correo:focus{
+    outline: none;
+    border-color: #d95a2b;
+    scale: 1.05;
+}
+#correo-submit{
+    display: block;
+    width: 150px;
+    height: 36px;
+    background-color: #d95a2b;
+    margin: 0 auto;
+    margin-top: 14px;
+    border-radius: 10px;
+    border: none;
+    color: #f4f1ea;
+    font-size: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+#correo-submit:hover{
+    background-color: #3d5a80;
+    scale: 1.1;
+}
